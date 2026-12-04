@@ -1,0 +1,2 @@
+# Ignore large raw CSVs over GitHub's 100 MB limit
+raw_data/*.csv
