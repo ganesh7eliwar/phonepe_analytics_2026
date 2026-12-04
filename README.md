@@ -25,6 +25,10 @@ This project examines how digital UPI payments, transaction values, average tick
 - **Heavy District Skewness & Regional Concentration:** District-quarter transaction value is strongly right-skewed (`mean = ₹22.06B` vs. `median = ₹4.82B`, `skew = +14.66`), driven by major urban/commercial hubs. The top 5 states (`Karnataka`, `Maharashtra`, `Telangana`, `Andhra Pradesh`, `Uttar Pradesh`) generate **53.46%** of total transaction value.
 - **Latest-Quarter Footprint (`2026-Q2`):** District-level totals reach **711.65M** registered users and **50.71M** registered merchants.
 
+## Dashboard Preview
+![phonepe_analytics_2026](visuals/Final_Exec_Summary_View.png)
+![phonepe_analytics_2026](visuals/Final_Regional_Deep_Dive_View.png)
+
 ## Repository Structure
 
 ```text
